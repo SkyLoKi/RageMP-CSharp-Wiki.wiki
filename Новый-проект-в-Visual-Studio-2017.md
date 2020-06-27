@@ -39,14 +39,10 @@ namespace NewProject
 {
     public class Class1 : Script
     {
-        public Class1()
+        [ServerEvent(Event.ResourceStart)]
+        public void OnResourceStart()
         {
-            Event.OnResourceStart += myResourceStart;
-        }
-
-        public void myResourceStart()
-        {
-            API.ConsoleOutput("Ресурс загружен успешно!");
+            NAPI.Util.ConsoleOutput($"Ресурс DOTFIX загружен успешно! ");
         }
     }
 }
