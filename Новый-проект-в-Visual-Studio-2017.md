@@ -2,7 +2,7 @@
 
 Откройте Visual Studio и создайте новый проект на основе Библиотеки классов `.NET Core`. Назовите свой проект, например, `NewProject` _(или по-другому)_ . Укажите расположение папки `resources`, где будет находиться Ваш проект, написанный для использования плагина `Bridge`. Нажмите ОК.
 
-#### > Обратите внимание, что галочку **`Создать каталог для решения`** нужно снять.
+#### > Обратите внимание, что галочку **`Создать каталог для решения`** я в примере снял.
 
 <p align="center">
 <img src="https://i.imgur.com/q9dN5Us.jpg">
@@ -51,7 +51,7 @@ namespace NewProject
 Теперь, чисто теоретически, нам должно будет показать сообщение в консоли, что ресурс загружен успешно.
 
 Теперь укажем серверу, что мы хотим запустить наш мод.
-Откроем файл `settings.xml` в папке `bridge` 
+Откроем файл `settings.xml` в папке `dotnet` 
 
 <p align="center">
 <img src="https://i.imgur.com/itVnkp7.jpg"  height = "400px">
@@ -81,7 +81,7 @@ Meta.xml: <https://wiki.gtanet.work/index.php?title=meta.xml>
 Укажем в файле meta.xml какие файлы необходимо запускать в нашем моде. Пропишем следующее содержимое:
 ```xml
 <meta>
-    <info name="Test" description="Create test gamemode with GTA-Dev.ru" />
+    <info name="Test" description="Create test gamemode with DOTFIX.NL" />
 
     <script src="Class1.cs" />
 </meta>
@@ -97,7 +97,7 @@ Meta.xml: <https://wiki.gtanet.work/index.php?title=meta.xml>
 ```json
 {
 	"maxplayers" : 30,
-	"name" : "Test Server | GTA-Dev.ru", 
+	"name" : "Test Server | DOOTFIX.NL", 
 	"gamemode" : "resources", 
 	"stream-distance" : 500.0,
 	"announce" : false,
