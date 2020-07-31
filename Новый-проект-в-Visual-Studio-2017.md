@@ -42,7 +42,7 @@ namespace NewProject
         [ServerEvent(Event.ResourceStart)]
         public void OnResourceStart()
         {
-            NAPI.Util.ConsoleOutput($"Ресурс DOTFIX загружен успешно! ");
+            NAPI.Util.ConsoleOutput($"Ресурс GTA-DEV.RU загружен успешно! ");
         }
     }
 }
@@ -81,7 +81,7 @@ Meta.xml: <https://wiki.gtanet.work/index.php?title=meta.xml>
 Укажем в файле meta.xml какие файлы необходимо запускать в нашем моде. Пропишем следующее содержимое:
 ```xml
 <meta>
-    <info name="Test" description="Create test gamemode with DOTFIX.NL" />
+    <info name="Test" description="Create test gamemode with GTA-DEV.RU" />
 
     <script src="Class1.cs" />
 </meta>
